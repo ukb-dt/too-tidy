@@ -39,7 +39,7 @@ No agency. No intent. No metaphysics.
 
 ---
 
-## 2. The pipeline becomes physically literal
+## 2. The pipeline becomes physically [literal](https://ukb-dt.github.io/power-grid/)
 
 You said:
 
